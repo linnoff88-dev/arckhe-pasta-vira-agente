@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Sua pasta vira o agente](guia/assets/banner.jpg)](https://inematds.github.io/pasta-vira-agente/guia/)
+[![Sua pasta vira o agente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/)
 
 ## O que é
 
@@ -12,7 +12,7 @@ a IA lê o mapa, vai só aonde a pergunta pede e responde com os seus arquivos. 
 seu trabalho sem montar enxame de agentes nem assinar dez ferramentas. Precisa de uma dessas IAs e de Python 3 para o
 conferidor.
 
-- 📖 Guia (o que é e em que ordem montar): **https://inematds.github.io/pasta-vira-agente/guia/**
+- 📖 Guia (o que é e em que ordem montar): **https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/**
 - 🛠️ Construir do zero, passo a passo: **[PLAYBOOK.md](PLAYBOOK.md)**
 - Python 3 só com a biblioteca padrão. Sem servidor, sem API, sem instalar pacote.
 
@@ -21,7 +21,7 @@ conferidor.
 Cole na sua IA (Claude Code ou Codex). Ela explica antes e não muda nada sem o seu sim:
 
 ```text
-Leia o repositório https://github.com/inematds/pasta-vira-agente (o README, a pasta modelo/ e o mapa.py). Me explique em linguagem simples a ideia: uma pasta organizada com um mapa curto no AGENTS.md e um contexto.md em cada subpasta, para qualquer IA achar sozinha o que precisa. Depois me pergunte em que eu trabalho e onde ficam hoje os meus arquivos (documentos, modelos de texto, clientes, alunos, casos). Não mude nada antes do meu sim. Com o meu sim: copie a pasta modelo/ para um lugar que eu escolher, me ajude a separar os meus arquivos nas subpastas certas, escreva o contexto.md de cada uma com as minhas regras, rode o mapa.py para conferir e me mostre o resultado. No fim, me faça uma pergunta de teste sobre a pasta e responda lendo só o que o mapa indica.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-pasta-vira-agente (o README, a pasta modelo/ e o mapa.py). Me explique em linguagem simples a ideia: uma pasta organizada com um mapa curto no AGENTS.md e um contexto.md em cada subpasta, para qualquer IA achar sozinha o que precisa. Depois me pergunte em que eu trabalho e onde ficam hoje os meus arquivos (documentos, modelos de texto, clientes, alunos, casos). Não mude nada antes do meu sim. Com o meu sim: copie a pasta modelo/ para um lugar que eu escolher, me ajude a separar os meus arquivos nas subpastas certas, escreva o contexto.md de cada uma com as minhas regras, rode o mapa.py para conferir e me mostre o resultado. No fim, me faça uma pergunta de teste sobre a pasta e responda lendo só o que o mapa indica.
 ```
 
 ---
@@ -73,7 +73,7 @@ cada pessoa abre a cópia local na IA dela. Quem só lê recebe permissão de le
 Codex (`codex`) ou Antigravity (`agy`, para o Gemini). Testado em Linux, Python 3.12, em 11/12/2026.
 
 ```bash
-git clone https://github.com/inematds/pasta-vira-agente
+git clone https://github.com/linnoff88-dev/arckhe-pasta-vira-agente
 cd pasta-vira-agente
 python3 -m unittest                      # 8 testes do conferidor
 python3 mapa.py conferir exemplos/marca  # APROVADO
@@ -96,10 +96,10 @@ do kit aprovam.
 
 Limites do que foi testado: [LIMITES.md](LIMITES.md).
 
-## Relacionados no INEMA
+## Relacionados no ARCKHÉ AI
 
-- [cerebro-com-portaria](https://github.com/inematds/cerebro-com-portaria): uma pasta-cérebro para vários agentes, com
+- [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria): uma pasta-cérebro para vários agentes, com
   uma portaria que confere cada fato novo antes de ele entrar. Use quando a pasta recebe dados de fora.
 - Este kit é o passo anterior: organizar a pasta e o mapa para qualquer IA navegar.
 
-Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://arckhe).

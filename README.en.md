@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Your folder becomes the agent](guia/assets/banner-en.jpg)](https://inematds.github.io/pasta-vira-agente/guia/en/)
+[![Your folder becomes the agent](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/en/)
 
 ## What it is
 
@@ -12,7 +12,7 @@ Codex, or Gemini, and the AI reads the map, goes only where the question leads, 
 anyone who wants an AI that knows their work without building a swarm of agents or subscribing to ten tools. You'll need
 one of these AIs and Python 3 for the checker.
 
-- 📖 Guide (what it is and what order to set it up in): **https://inematds.github.io/pasta-vira-agente/guia/en/**
+- 📖 Guide (what it is and what order to set it up in): **https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/en/**
 - 🛠️ Build from scratch, step by step: **[PLAYBOOK.md](PLAYBOOK.md)**
 - Python 3 with the standard library only. No server, no API, no packages to install.
 
@@ -21,7 +21,7 @@ one of these AIs and Python 3 for the checker.
 Paste this into your AI (Claude Code or Codex). It explains first and waits for your approval before changing anything:
 
 ```text
-Read the repository at https://github.com/inematds/pasta-vira-agente (the README, the modelo/ folder, and mapa.py). Explain the idea to me in plain language: an organized folder with a short map in AGENTS.md and a contexto.md in each subfolder so any AI can find what it needs on its own. Then ask me what kind of work I do and where I currently keep my files (documents, text templates, clients, students, cases). Don't change anything until I say yes. Once I say yes: copy the modelo/ folder to a location I choose, help me sort my files into the right subfolders, write each subfolder's contexto.md with my rules, run mapa.py to check the folder, and show me the result. Finally, ask me a test question about the folder and answer it by reading only what the map points to.
+Read the repository at https://github.com/linnoff88-dev/arckhe-pasta-vira-agente (the README, the modelo/ folder, and mapa.py). Explain the idea to me in plain language: an organized folder with a short map in AGENTS.md and a contexto.md in each subfolder so any AI can find what it needs on its own. Then ask me what kind of work I do and where I currently keep my files (documents, text templates, clients, students, cases). Don't change anything until I say yes. Once I say yes: copy the modelo/ folder to a location I choose, help me sort my files into the right subfolders, write each subfolder's contexto.md with my rules, run mapa.py to check the folder, and show me the result. Finally, ask me a test question about the folder and answer it by reading only what the map points to.
 ```
 
 ---
@@ -73,7 +73,7 @@ each person opens their local copy in their own AI. Give readers read access and
 Codex (`codex`), or Antigravity (`agy`, for Gemini). Tested on Linux with Python 3.12 on 11/12/2026.
 
 ```bash
-git clone https://github.com/inematds/pasta-vira-agente
+git clone https://github.com/linnoff88-dev/arckhe-pasta-vira-agente
 cd pasta-vira-agente
 python3 -m unittest                      # 8 checker tests
 python3 mapa.py conferir exemplos/marca  # APROVADO
@@ -96,10 +96,10 @@ three examples in the kit passing.
 
 Testing limits are documented in [LIMITES.md](LIMITES.md).
 
-## Related projects from INEMA
+## Related projects from ARCKHÉ AI
 
-- [cerebro-com-portaria](https://github.com/inematds/cerebro-com-portaria): a folder that serves as a brain for multiple agents,
+- [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria): a folder that serves as a brain for multiple agents,
   with a gatekeeper that checks each new fact before it goes in. Use it when the folder receives outside data.
 - This kit is the step before that: organize the folder and the map so any AI can navigate them.
 
-Free and open content from [INEMA.CLUB](https://inema.club).
+Free and open content from [ARCKHÉ AI](https://arckhe).

@@ -1,6 +1,6 @@
 # PLAYBOOK — da pasta vazia à pasta-agente funcionando
 
-**🇧🇷 Português** · Guia: https://inematds.github.io/pasta-vira-agente/guia/ · Kit: [README](README.md)
+**🇧🇷 Português** · Guia: https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/ · Kit: [README](README.md)
 
 ## 1. O que você vai construir
 
@@ -49,7 +49,7 @@ ferramentas (no kit): mapa.py · mesma-pergunta.sh · tests/test_mapa.py
 - **Objetivo:** ter o modelo e o conferidor na máquina. **Quem:** 🧠 você.
 - **Comando:**
   ```bash
-  git clone https://github.com/inematds/pasta-vira-agente
+  git clone https://github.com/linnoff88-dev/arckhe-pasta-vira-agente
   cd pasta-vira-agente && python3 -m unittest
   ```
 - **Conferência:** `python3 -m unittest` → `Ran 8 tests … OK`.
@@ -134,5 +134,5 @@ quiser travar, ponha o `conferir` num gancho de `pre-commit` do git (sai 1 quand
 ## 7. Próximos passos
 
 - Uma pasta por área (marca, turma, financeiro), cada uma com o seu mapa.
-- Pasta que recebe dados de fora (e-mail, formulário): conheça o [cerebro-com-portaria](https://github.com/inematds/cerebro-com-portaria).
+- Pasta que recebe dados de fora (e-mail, formulário): conheça o [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria).
 - Equipe: a pasta numa pasta sincronizada (Drive/OneDrive), com leitura para quem só pergunta.

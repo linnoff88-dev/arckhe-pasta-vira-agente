@@ -6,13 +6,14 @@
 -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Pasta vira agente — an organized folder with a short map, for any AI</title>
-<meta content="A free kit from INEMA. You don’t need a swarm of agents: with a short map (AGENTS.md) and a contexto.md file in each subfolder, Claude, Codex, and Gemini can find what they need on their own." name="description"/>
+<meta content="A free kit from ARCKHÉ AI. You don’t need a swarm of agents: with a short map (AGENTS.md) and a contexto.md file in each subfolder, Claude, Codex, and Gemini can find what they need on their own." name="description"/>
 <meta content="Pasta vira agente — your folder becomes the agent" property="og:title"/>
-<meta content="A short map guides any AI through your files. Get the free kit online at inema.club." property="og:description"/>
-<meta content="https://inematds.github.io/pasta-vira-agente/guia/assets/banner-en.jpg" property="og:image"/>
+<meta content="A short map guides any AI through your files. Get the free kit online at arckhe." property="og:description"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/assets/banner-en.jpg" property="og:image"/>
 
 
 
@@ -24,18 +25,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -46,7 +47,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -60,7 +61,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -73,11 +74,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -246,7 +247,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -311,15 +312,15 @@
   .anim .veredito.k{color:var(--ok)}
   @media (max-width:520px){.anim .ias{grid-template-columns:1fr}}
 </style>
-<link href="https://inematds.github.io/pasta-vira-agente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/pasta-vira-agente/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/pasta-vira-agente/guia/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/es/" hreflang="es" rel="alternate"/></head>
 <body>
 <div class="topo"><div class="wrap">
 <span class="marca">
 <a class="logo" href="#top">🗂️ Pasta vira agente</a>
 <span aria-hidden="true" class="sep">|</span>
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a>
 </span>
 <nav aria-label="Sections" class="menu">
 <a href="#pecas">4 pieces</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a>
@@ -547,7 +548,7 @@
 <h3>That's when something more is worth it</h3>
 <ul class="lista">
 <li><div><strong>A task that runs automatically every day</strong><span>the folder doesn't schedule anything; you need a scheduler.</span></div></li>
-<li><div><strong>Data from outside sources</strong><span>email or a form needs a gatekeeper to check submissions before letting them in, as in the kit <a href="https://inematds.github.io/cerebro-com-portaria/guia/" rel="noopener" target="_blank">a brain with a gatekeeper</a>.</span></div></li>
+<li><div><strong>Data from outside sources</strong><span>email or a form needs a gatekeeper to check submissions before letting them in, as in the kit <a href="https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/guia/" rel="noopener" target="_blank">a brain with a gatekeeper</a>.</span></div></li>
 </ul>
 </div>
 </div>
@@ -616,13 +617,13 @@
 <button class="btn" id="copiar" type="button">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="2" width="13" x="9" y="9"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/pasta-vira-agente (the README, the modelo/ folder, and mapa.py). Explain the idea to me in plain language: an organized folder with a short map in AGENTS.md and a contexto.md file in each subfolder so any AI can find what it needs on its own. Then ask me what I do for work and where I currently keep my files (documents, text templates, customers, students, cases). Don’t change anything until I say yes. Once I say yes: copy the modelo/ folder to a location I choose, help me sort my files into the right subfolders, write a contexto.md file for each one with my rules, run mapa.py to check the setup, and show me the result. Finally, ask me a test question about the folder and answer it by reading only what the map points to.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-pasta-vira-agente (the README, the modelo/ folder, and mapa.py). Explain the idea to me in plain language: an organized folder with a short map in AGENTS.md and a contexto.md file in each subfolder so any AI can find what it needs on its own. Then ask me what I do for work and where I currently keep my files (documents, text templates, customers, students, cases). Don’t change anything until I say yes. Once I say yes: copy the modelo/ folder to a location I choose, help me sort my files into the right subfolders, write a contexto.md file for each one with my rules, run mapa.py to check the setup, and show me the result. Finally, ask me a test question about the folder and answer it by reading only what the map points to.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Open the <a href="https://github.com/inematds/pasta-vira-agente/tree/main/provas" rel="noopener" target="_blank">answers from the 3 AI tools</a> and the <a href="https://github.com/inematds/pasta-vira-agente/tree/main/exemplos" rel="noopener" target="_blank">example folders</a> in the browser.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">There’s no installer: it’s a template folder and two small programs. Everything is in the repository <a href="https://github.com/inematds/pasta-vira-agente" rel="noopener" target="_blank">github.com/inematds/pasta-vira-agente</a>.</p></div>
-<div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands and tests are in the <a href="https://github.com/inematds/pasta-vira-agente#instala%C3%A7%C3%A3o-t%C3%A9cnica" rel="noopener" target="_blank">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/pasta-vira-agente/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">playbook</a>.</p></div>
+<div class="bloco"><h3>Just want to see how it works without installing anything?</h3><p class="mut">Open the <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/tree/main/provas" rel="noopener" target="_blank">answers from the 3 AI tools</a> and the <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/tree/main/exemplos" rel="noopener" target="_blank">example folders</a> in the browser.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">There’s no installer: it’s a template folder and two small programs. Everything is in the repository <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente" rel="noopener" target="_blank">github.com/linnoff88-dev/arckhe-pasta-vira-agente</a>.</p></div>
+<div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands and tests are in the <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente#instala%C3%A7%C3%A3o-t%C3%A9cnica" rel="noopener" target="_blank">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">playbook</a>.</p></div>
 </div>
 </div></div></section>
 <!-- ========== VÍDEOS ========== -->
@@ -642,7 +643,7 @@
 <div class="numero"><b>37 of 60</b><span>lines in the brand folder's map. The checker rejects any map over 60 lines.</span></div>
 <div class="numero"><b>8 of 8</b><span>the checker's automated tests pass: correct folder, missing map, long map, drawer without a note, broken path, incorrect shortcut, directory tree, and all 3 examples.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">The answers are in the folder <a href="https://github.com/inematds/pasta-vira-agente/tree/main/provas" rel="noopener" target="_blank">evidence</a> from the kit, and the tests in the folder <a href="https://github.com/inematds/pasta-vira-agente/tree/main/tests" rel="noopener" target="_blank">tests</a>.</p>
+<p class="sub" style="font-size:.93rem">The answers are in the folder <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/tree/main/provas" rel="noopener" target="_blank">evidence</a> from the kit, and the tests in the folder <a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/tree/main/tests" rel="noopener" target="_blank">tests</a>.</p>
 </div></section>
 <!-- ========== PERGUNTAS ========== -->
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -660,16 +661,16 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
 <h2>How much time do you waste explaining your work to AI all over again?</h2>
-<p>The Pasta vira agente kit is free on <a href="https://inema.club" rel="noopener" target="_blank">inema.club</a>, right on the web.</p>
+<p>The Pasta vira agente kit is free on <a href="https://arckhe" rel="noopener" target="_blank">arckhe</a>, right on the web.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/pasta-vira-agente/tree/main/modelo" rel="noopener" target="_blank">The template folder</a><a href="https://github.com/inematds/pasta-vira-agente/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">Build from scratch (playbook)</a><a href="https://github.com/inematds/pasta-vira-agente" rel="noopener" target="_blank">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/tree/main/modelo" rel="noopener" target="_blank">The template folder</a><a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">Build from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente" rel="noopener" target="_blank">The kit on GitHub</a></p>
 </div></section>
 </main>
 <footer><div class="wrap">
 <nav aria-label="Footer">
-<span>Pasta vira agente · INEMA kit</span>
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
-<a href="https://github.com/inematds/pasta-vira-agente" rel="noopener" target="_blank">GitHub</a>
+<span>Pasta vira agente · ARCKHÉ AI kit</span>
+<a class="arckhe" href="https://arckhe" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a href="https://github.com/linnoff88-dev/arckhe-pasta-vira-agente" rel="noopener" target="_blank">GitHub</a>
 </nav>
 <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
