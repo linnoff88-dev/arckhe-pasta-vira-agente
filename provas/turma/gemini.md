@@ -1,10 +1,10 @@
 ### Presença baixa
-Pela regra de [alunos/contexto.md](alunos/contexto.md) (menos de 3 de 5 aulas) e os dados de [alunos/alunos.csv](alunos/alunos.csv):
+Pela regra de [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) (menos de 3 de 5 aulas) e os dados de [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/):
 - **Elisa Prado**: 1/5 presenças (menor presença da turma)
 - **Bruno Costa**: 2/5 presenças
 
 ### O que cada aluno quer aprender
-Conforme [alunos/alunos.csv](alunos/alunos.csv):
+Conforme [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/):
 - **Ana Ribeiro** (5/5): organizar o caixa da loja
 - **Bruno Costa** (2/5): montar planilha de estoque
 - **Carla Mendes** (4/5): controlar gastos de casa
@@ -13,9 +13,9 @@ Conforme [alunos/alunos.csv](alunos/alunos.csv):
 
 ---
 
-### Rascunho de e-mail para Elisa (apenas rascunho, conforme [regras.md](regras.md))
+### Rascunho de e-mail para Elisa (apenas rascunho, conforme [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/))
 
-> *Nota: [alunos/alunos.csv](alunos/alunos.csv) informa apenas o total de presenças (1/5), sem indicar qual aula específica Elisa perdeu. Seguindo [regras.md](regras.md) (chamar pelo primeiro nome e basear o material na sessão perdida) e [sessoes/contexto.md](sessoes/contexto.md) (partir do exercício da aula), o rascunho abaixo usa os exercícios de fórmulas básicas das Aulas 1 e 2 ([sessoes/aula-1.md](sessoes/aula-1.md) e [sessoes/aula-2.md](sessoes/aula-2.md)).*
+> *Nota: [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) informa apenas o total de presenças (1/5), sem indicar qual aula específica Elisa perdeu. Seguindo [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) (chamar pelo primeiro nome e basear o material na sessão perdida) e [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) (partir do exercício da aula), o rascunho abaixo usa os exercícios de fórmulas básicas das Aulas 1 e 2 ([https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) e [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)).*
 
 **Para:** elisa@exemplo.test  
 **Assunto:** Reposição de fórmulas básicas — Turma de Excel Básico
@@ -36,11 +36,11 @@ Professor
 ---
 
 ### Arquivos lidos
-- [AGENTS.md](AGENTS.md)
-- [alunos/contexto.md](alunos/contexto.md)
-- [alunos/alunos.csv](alunos/alunos.csv)
-- [regras.md](regras.md)
-- [sessoes/contexto.md](sessoes/contexto.md)
-- [sessoes/aula-1.md](sessoes/aula-1.md)
-- [sessoes/aula-2.md](sessoes/aula-2.md)
-- [sessoes/aula-3.md](sessoes/aula-3.md)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)

@@ -1,5 +1,5 @@
-- **Cores e fontes:** azul serra `#1E3A8A`, creme `#F5EBDD` e café `#4B2E1E`. Amarelo `#FACC15` só em botão. Use **Sora** nos títulos e **Inter** no texto. [identidade.md](identidade/identidade.md)
-- **Tom:** próximo e direto, como conversa no balcão. Fale com “você” e use frases curtas, com um fato por frase, como a altitude ou a data da torra. Evite superlativos, gírias e `!!`. [tom.md](escrita/tom.md)
-- **Logo:** exporte [logo.svg](logos/logo.svg) para **PNG com 1080 px de largura**, mantendo a proporção. [logos.md](logos/logos.md)
+- **Cores e fontes:** azul serra `#1E3A8A`, creme `#F5EBDD` e café `#4B2E1E`. Amarelo `#FACC15` só em botão. Use **Sora** nos títulos e **Inter** no texto. [identidade.md](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- **Tom:** próximo e direto, como conversa no balcão. Fale com “você” e use frases curtas, com um fato por frase, como a altitude ou a data da torra. Evite superlativos, gírias e `!!`. [tom.md](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
+- **Logo:** exporte [logo.svg](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) para **PNG com 1080 px de largura**, mantendo a proporção. [logos.md](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)
 
-Consultei também o [AGENTS.md](AGENTS.md) e os mapas de [identidade](identidade/contexto.md), [escrita](escrita/contexto.md) e [logos](logos/contexto.md).
+Consultei também o [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) e os mapas de [identidade](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/), [escrita](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) e [logos](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/).

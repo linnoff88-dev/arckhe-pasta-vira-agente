@@ -98,7 +98,7 @@ Consulta los límites de lo que se probó en [LIMITES.md](LIMITES.md).
 
 ## Relacionados en ARCKHÉ AI
 
-- [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria) es una carpeta que funciona como cerebro para varios agentes,
+- [cerebro-com-portaria](https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria) es una carpeta que funciona como cerebro para varios agentes,
   con un control de entrada que verifica cada dato nuevo antes de incorporarlo. Úsala cuando la carpeta reciba datos externos.
 - Este kit cubre el paso previo de organizar la carpeta y el mapa para que cualquier IA pueda navegar por ella.
 

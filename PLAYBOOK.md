@@ -10,9 +10,9 @@ abre só o que a pergunta pede e responde citando os seus arquivos.
 
 ```text
 você pergunta ──► IA lê AGENTS.md (mapa, ≤ 60 linhas)
-                     │  "pergunta sobre cliente → registros/contexto.md"
+                     │  "pergunta sobre cliente → https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/"
                      ▼
-                  registros/contexto.md (o que tem, regras)
+                  https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/ (o que tem, regras)
                      │
                      ▼
                   registros/padaria-bom-dia.md ──► resposta citando o arquivo
@@ -33,7 +33,7 @@ minha-pasta-agente/
 ├── AGENTS.md        # o mapa: onde ler para cada pergunta + árvore (gerada pelo mapa.py)
 ├── CLAUDE.md        # 1 linha: "leia o AGENTS.md" (o Claude Code lê este nome)
 ├── GEMINI.md        # 1 linha: "leia o AGENTS.md" (o Gemini lê este nome)
-├── regras.md        # fazer / não fazer
+├── https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/        # fazer / não fazer
 ├── documentos/
 │   └── contexto.md  # o que tem, quando ler, regras desta parte
 ├── modelos/
@@ -71,10 +71,10 @@ ferramentas (no kit): mapa.py · mesma-pergunta.sh · tests/test_mapa.py
   ## Onde ler para cada pergunta
   | Pergunta sobre… | Leia primeiro |
   |---|---|
-  | quem somos, o que fazemos | [documentos/contexto.md](documentos/contexto.md) |
-  | como escrever um texto, e-mail ou post | [modelos/contexto.md](modelos/contexto.md) |
-  | um cliente, aluno ou caso | [registros/contexto.md](registros/contexto.md) |
-  | o que pode e o que não pode | [regras.md](regras.md) |
+  | quem somos, o que fazemos | [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) |
+  | como escrever um texto, e-mail ou post | [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) |
+  | um cliente, aluno ou caso | [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) |
+  | o que pode e o que não pode | [https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) |
 
   ## Árvore
   <!-- arvore:inicio -->
@@ -91,7 +91,7 @@ ferramentas (no kit): mapa.py · mesma-pergunta.sh · tests/test_mapa.py
 
 ### Passo 4 — Um `contexto.md` por subpasta
 - **Objetivo:** cada parte diz o que tem, quando ler e as regras. **Quem:** 🧠 você + 🤖 IA.
-- **Arquivo** (ex.: `registros/contexto.md`):
+- **Arquivo** (ex.: `https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/`):
   ```markdown
   # registros/
 
@@ -134,5 +134,5 @@ quiser travar, ponha o `conferir` num gancho de `pre-commit` do git (sai 1 quand
 ## 7. Próximos passos
 
 - Uma pasta por área (marca, turma, financeiro), cada uma com o seu mapa.
-- Pasta que recebe dados de fora (e-mail, formulário): conheça o [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria).
+- Pasta que recebe dados de fora (e-mail, formulário): conheça o [cerebro-com-portaria](https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria).
 - Equipe: a pasta numa pasta sincronizada (Drive/OneDrive), com leitura para quem só pergunta.

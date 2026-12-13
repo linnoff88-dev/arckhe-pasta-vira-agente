@@ -9,7 +9,7 @@
 - **Carla Mendes — 4/5.** Quer controlar os gastos de casa.
 - **Diego Alves — 3/5.** Quer fazer um relatório para o chefe.
 
-Fontes: [mapa da turma](AGENTS.md), [critério de presença baixa](alunos/contexto.md) e [dados dos alunos](alunos/alunos.csv).
+Fontes: [mapa da turma](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/), [critério de presença baixa](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) e [dados dos alunos](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/).
 
 **Rascunho de e-mail**
 
@@ -21,4 +21,4 @@ Para praticar fórmulas básicas, monte uma planilha com duas colunas, **Dia** e
 
 Abraço!
 
-Usei o exercício da Aula 1 por combinar com o objetivo da Elisa. O registro informa quantas aulas ela frequentou, sem indicar quais. [Contexto das sessões](sessoes/contexto.md) · [Aula 1](sessoes/aula-1.md) · [Regras da turma](regras.md)
+Usei o exercício da Aula 1 por combinar com o objetivo da Elisa. O registro informa quantas aulas ela frequentou, sem indicar quais. [Contexto das sessões](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) · [Aula 1](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/) · [Regras da turma](https://linnoff88-dev.github.io/arckhe-pasta-vira-agente/)

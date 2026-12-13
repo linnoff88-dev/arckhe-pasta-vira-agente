@@ -98,7 +98,7 @@ Testing limits are documented in [LIMITES.md](LIMITES.md).
 
 ## Related projects from ARCKHÉ AI
 
-- [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria): a folder that serves as a brain for multiple agents,
+- [cerebro-com-portaria](https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria): a folder that serves as a brain for multiple agents,
   with a gatekeeper that checks each new fact before it goes in. Use it when the folder receives outside data.
 - This kit is the step before that: organize the folder and the map so any AI can navigate them.
 

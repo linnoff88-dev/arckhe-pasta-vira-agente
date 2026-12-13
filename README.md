@@ -98,7 +98,7 @@ Limites do que foi testado: [LIMITES.md](LIMITES.md).
 
 ## Relacionados no ARCKHÉ AI
 
-- [cerebro-com-portaria](https://github.com/linnoff88-dev/cerebro-com-portaria): uma pasta-cérebro para vários agentes, com
+- [cerebro-com-portaria](https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria): uma pasta-cérebro para vários agentes, com
   uma portaria que confere cada fato novo antes de ele entrar. Use quando a pasta recebe dados de fora.
 - Este kit é o passo anterior: organizar a pasta e o mapa para qualquer IA navegar.
 
